@@ -1,0 +1,10 @@
+# CPU part: data prep, episodes, metrics, tests (works on a Mac without GPU)
+numpy>=1.26
+pillow>=10
+scikit-image>=0.22
+scipy>=1.11
+scikit-learn>=1.3
+pandas>=2.0
+pyyaml>=6
+tqdm>=4.66
+pytest>=8

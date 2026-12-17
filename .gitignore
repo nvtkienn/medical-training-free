@@ -1,0 +1,18 @@
+# data / outputs / weights never go to git
+/data/
+/outputs/
+/cache/
+/weights/
+/checkpoints/
+*.pth
+*.pt
+*.safetensors
+*.npz
+# env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# local path overrides
+configs/paths.server.local.yaml

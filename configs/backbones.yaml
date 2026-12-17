@@ -1,0 +1,9 @@
+dinov3:
+  hub_name: dinov3_vitl16          # ViT-L/16 -> 64x64 grid at 1024 px
+  weights: /path/to/dinov3_vitl16_pretrain_lvd1689m.pth
+  image_size: 1024
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+sam3:
+  checkpoint: null                 # null -> download from HF (needs HF access to facebook/sam3)
+  bpe_path: null                   # null -> package asset

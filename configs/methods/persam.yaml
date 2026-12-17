@@ -1,0 +1,6 @@
+# PerSAM (Zhang et al., ICLR'24) - training-free variant, matching on DINOv3 instead of SAM features
+name: persam
+topk: 1                 # 1 positive (max sim) + 1 negative (min sim) point
+cascaded_refine: true   # 2 post-refinement steps (mask_input, then box+mask)
+target_guided_attention: true    # attn_sim into token->image cross-attention (persam_hooks.py)
+target_semantic_prompting: true  # masked-mean SAM3 embedding of the reference added to tokens

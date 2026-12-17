@@ -1,0 +1,6 @@
+# GF-SAM (Zhang et al., NeurIPS'24) - defaults from matcher/GFSAM.py
+name: gfsam
+# Original: max 128 points on a DINOv2 37x37 grid (1369 cells, ~9.3%).
+# DINOv3 here gives 64x64 = 4096 cells -> keep the same point DENSITY: 128 * 4096 / 1369 = 383.
+# Set 128 to reproduce the literal original cap (ablation).
+max_points: 383

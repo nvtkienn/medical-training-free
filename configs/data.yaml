@@ -1,0 +1,21 @@
+# Protocol (docs/SURVEY_TrainFreePatho.md section 4)
+source_mpp: 0.25
+target_mpp: 0.5            # 20x. At 1.0 mpp median ROI is ~950x770 px < 1024 tile (RQ2 sweeps 2 / 1 / 0.5)
+tile_size: 1024
+stride: 1024               # non-overlapping tiles
+min_valid_frac: 0.1        # drop tiles with < 10% annotated pixels (keeps 98% of annotated test area; 0.5 lost 20%)
+ignore_label: 0            # fill value for tile padding (= outside ROI)
+ignore_labels: [0, 7]      # don't care in metrics: 0 outside_roi, 7 exclude (2.3% of pixels)
+# BCSS raw codes (meta/gtruth_codes.tsv). Each target class = set of raw codes.
+# TODO: confirm grouping for necrosis / inflammatory against the official BCSS baseline before enabling.
+classes:
+  tumor: [1]
+  stroma: [2]
+  # necrosis: [4]
+  # inflammatory: [3, 10, 11]
+test_tss: [OL, LL, E2, EW, GM, S3]   # official BCSS test hospitals; rest = train (reference pool)
+episodes:
+  shots: 1
+  seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  ref_min_class_frac: 0.10   # reference tile must contain >= 10% of the class
+  keep_empty_queries: true   # test keeps tiles without the class (measures false positives)

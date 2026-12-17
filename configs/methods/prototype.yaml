@@ -1,0 +1,3 @@
+# Minimal baseline: masked-average DINOv3 prototype -> cosine map -> Otsu threshold
+name: prototype
+threshold: otsu

@@ -1,0 +1,8 @@
+# Paths on the local Mac (CPU only: data prep, episodes, mock runs)
+bcss_root: ../CrowdsourcingDataset-Amgadetal2019   # contains images/ masks/ meta/
+work_dir: ./data/bcss_mpp0.5                         # prepared tiles + metadata.csv
+episodes_dir: ./data/episodes
+out_dir: ./outputs
+cache_dir: ./cache
+dinov3_repo: null
+sam3_repo: null

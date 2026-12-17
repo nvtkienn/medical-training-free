@@ -1,0 +1,12 @@
+# Server only (CUDA). Install torch matching your CUDA first, e.g.:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+-r requirements.txt
+torch>=2.5
+torchvision
+einops
+pycocotools        # imported by third_party/insid3/utils/data.py
+opencv-python-headless
+# SAM3 (official): pip install -e <path>/sam3   (git clone https://github.com/facebookresearch/sam3)
+# DINOv3 (official): git clone https://github.com/facebookresearch/dinov3 ; loaded via torch.hub(source="local")
+# INSID3 CRF (optional, only for mask_refiner=crf): see third_party/insid3/README.md
+huggingface_hub

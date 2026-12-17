@@ -1,0 +1,8 @@
+# TEMPLATE for the 8xH100 server - edit the paths below.
+bcss_root: /path/to/CrowdsourcingDataset-Amgadetal2019
+work_dir: /path/to/work/bcss_1mpp
+episodes_dir: /path/to/work/episodes
+out_dir: /path/to/work/outputs
+cache_dir: /path/to/work/cache
+dinov3_repo: /path/to/dinov3          # git clone https://github.com/facebookresearch/dinov3
+sam3_repo: /path/to/sam3              # git clone https://github.com/facebookresearch/sam3 && pip install -e .

@@ -1,0 +1,8 @@
+# INSID3 (visinf) - defaults from opts.py / models/insid3.py
+name: insid3
+image_size: 1024
+svd_components: 500
+tau: 0.6
+merge_threshold: 0.2
+mask_refiner: crf        # paper setting chosen for this project; repo default is bilinear (fallback if CRF lib missing)
+crf_size: 640

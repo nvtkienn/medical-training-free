@@ -1,0 +1,12 @@
+[submodule "third_party/insid3"]
+	path = third_party/insid3
+	url = https://github.com/visinf/insid3
+[submodule "third_party/GF-SAM"]
+	path = third_party/GF-SAM
+	url = https://github.com/ANDYZAQ/GF-SAM
+[submodule "third_party/Personalize-SAM"]
+	path = third_party/Personalize-SAM
+	url = https://github.com/ZrrSkywalker/Personalize-SAM
+[submodule "third_party/MedPro"]
+	path = third_party/MedPro
+	url = https://github.com/CVL-hub/MedPro

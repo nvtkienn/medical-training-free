@@ -1,0 +1,4 @@
+# MedPro (MICCAI'26) - defaults from notebooks/config.yaml (Abd-MRI / Card-MRI)
+name: medpro
+padding: [200]          # original: 50 px on 256-px slices (~20%) -> scaled to 1024-px tiles
+ismatched: true         # histogram-match reference to query for zoom-in view
